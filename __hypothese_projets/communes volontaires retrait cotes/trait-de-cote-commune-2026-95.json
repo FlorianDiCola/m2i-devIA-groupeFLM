@@ -1,0 +1,1103 @@
+{
+  "count": 1052,
+  "next_page": "https://api-aln.datahub.din.developpement-durable.gouv.fr/ref_aln/trait_de_cote/communes?is_active=true&type_export=JSON&per_page=100&page=2",
+  "previous_page": null,
+  "data": [
+    {
+      "code_commune": "06004",
+      "nom_commune": "ANTIBES",
+      "code_departement": "06",
+      "nom_departement": "Alpes-Maritimes",
+      "code_region": "93",
+      "nom_region": "Provence-Alpes-Côte d'Azur",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2023_698",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047911613",
+          "start_date": "2023-08-01",
+          "end_date": "2024-06-10",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2024_531",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049690164",
+          "start_date": "2024-06-11",
+          "end_date": "2026-02-13",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "06059",
+      "nom_commune": "EZE",
+      "code_departement": "06",
+      "nom_departement": "Alpes-Maritimes",
+      "code_region": "93",
+      "nom_region": "Provence-Alpes-Côte d'Azur",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2022_750",
+          "url_decret": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000045726134",
+          "start_date": "2022-05-01",
+          "end_date": "2023-07-31",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2023_698",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047911613",
+          "start_date": "2023-08-01",
+          "end_date": "2024-06-10",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2024_531",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049690164",
+          "start_date": "2024-06-11",
+          "end_date": "2026-02-13",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "11145",
+      "nom_commune": "FLEURY",
+      "code_departement": "11",
+      "nom_departement": "Aude",
+      "code_region": "76",
+      "nom_region": "Occitanie",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2022_750",
+          "url_decret": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000045726134",
+          "start_date": "2022-05-01",
+          "end_date": "2023-07-31",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2023_698",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047911613",
+          "start_date": "2023-08-01",
+          "end_date": "2024-06-10",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2024_531",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049690164",
+          "start_date": "2024-06-11",
+          "end_date": "2026-02-13",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "11170",
+      "nom_commune": "GRUISSAN",
+      "code_departement": "11",
+      "nom_departement": "Aude",
+      "code_region": "76",
+      "nom_region": "Occitanie",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "13004",
+      "nom_commune": "ARLES",
+      "code_departement": "13",
+      "nom_departement": "Bouches-du-Rhône",
+      "code_region": "93",
+      "nom_region": "Provence-Alpes-Côte d'Azur",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2024_531",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049690164",
+          "start_date": "2024-06-11",
+          "end_date": "2026-02-13",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "13022",
+      "nom_commune": "CASSIS",
+      "code_departement": "13",
+      "nom_departement": "Bouches-du-Rhône",
+      "code_region": "93",
+      "nom_region": "Provence-Alpes-Côte d'Azur",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2022_750",
+          "url_decret": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000045726134",
+          "start_date": "2022-05-01",
+          "end_date": "2023-07-31",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2023_698",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047911613",
+          "start_date": "2023-08-01",
+          "end_date": "2024-06-10",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2024_531",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049690164",
+          "start_date": "2024-06-11",
+          "end_date": "2026-02-13",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "13028",
+      "nom_commune": "CIOTAT",
+      "code_departement": "13",
+      "nom_departement": "Bouches-du-Rhône",
+      "code_region": "93",
+      "nom_region": "Provence-Alpes-Côte d'Azur",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2023_698",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047911613",
+          "start_date": "2023-08-01",
+          "end_date": "2024-06-10",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2024_531",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049690164",
+          "start_date": "2024-06-11",
+          "end_date": "2026-02-13",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "13055",
+      "nom_commune": "MARSEILLE",
+      "code_departement": "13",
+      "nom_departement": "Bouches-du-Rhône",
+      "code_region": "93",
+      "nom_region": "Provence-Alpes-Côte d'Azur",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2023_698",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047911613",
+          "start_date": "2023-08-01",
+          "end_date": "2024-06-10",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2024_531",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049690164",
+          "start_date": "2024-06-11",
+          "end_date": "2026-02-13",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "13077",
+      "nom_commune": "PORT DE BOUC",
+      "code_departement": "13",
+      "nom_departement": "Bouches-du-Rhône",
+      "code_region": "93",
+      "nom_region": "Provence-Alpes-Côte d'Azur",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2024_531",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049690164",
+          "start_date": "2024-06-11",
+          "end_date": "2026-02-13",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "13104",
+      "nom_commune": "SAUSSET LES PINS",
+      "code_departement": "13",
+      "nom_departement": "Bouches-du-Rhône",
+      "code_region": "93",
+      "nom_region": "Provence-Alpes-Côte d'Azur",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2023_698",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047911613",
+          "start_date": "2023-08-01",
+          "end_date": "2024-06-10",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2024_531",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049690164",
+          "start_date": "2024-06-11",
+          "end_date": "2026-02-13",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "14022",
+      "nom_commune": "ASNELLES",
+      "code_departement": "14",
+      "nom_departement": "Calvados",
+      "code_region": "28",
+      "nom_region": "Normandie",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2022_750",
+          "url_decret": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000045726134",
+          "start_date": "2022-05-01",
+          "end_date": "2023-07-31",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2023_698",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047911613",
+          "start_date": "2023-08-01",
+          "end_date": "2024-06-10",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2024_531",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049690164",
+          "start_date": "2024-06-11",
+          "end_date": "2026-02-13",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "14066",
+      "nom_commune": "BERNIERES SUR MER",
+      "code_departement": "14",
+      "nom_departement": "Calvados",
+      "code_region": "28",
+      "nom_region": "Normandie",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2022_750",
+          "url_decret": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000045726134",
+          "start_date": "2022-05-01",
+          "end_date": "2023-07-31",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2023_698",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047911613",
+          "start_date": "2023-08-01",
+          "end_date": "2024-06-10",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2024_531",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049690164",
+          "start_date": "2024-06-11",
+          "end_date": "2026-02-13",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "14165",
+      "nom_commune": "COLLEVILLE SUR MER",
+      "code_departement": "14",
+      "nom_departement": "Calvados",
+      "code_region": "28",
+      "nom_region": "Normandie",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2024_531",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049690164",
+          "start_date": "2024-06-11",
+          "end_date": "2026-02-13",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "14191",
+      "nom_commune": "COURSEULLES SUR MER",
+      "code_departement": "14",
+      "nom_departement": "Calvados",
+      "code_region": "28",
+      "nom_region": "Normandie",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2022_750",
+          "url_decret": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000045726134",
+          "start_date": "2022-05-01",
+          "end_date": "2023-07-31",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2023_698",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047911613",
+          "start_date": "2023-08-01",
+          "end_date": "2024-06-10",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2024_531",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049690164",
+          "start_date": "2024-06-11",
+          "end_date": "2026-02-13",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "14312",
+      "nom_commune": "GRANDCAMP MAISY",
+      "code_departement": "14",
+      "nom_departement": "Calvados",
+      "code_region": "28",
+      "nom_region": "Normandie",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "14318",
+      "nom_commune": "GRAYE SUR MER",
+      "code_departement": "14",
+      "nom_departement": "Calvados",
+      "code_region": "28",
+      "nom_region": "Normandie",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "14430",
+      "nom_commune": "MEUVAINES",
+      "code_departement": "14",
+      "nom_departement": "Calvados",
+      "code_region": "28",
+      "nom_region": "Normandie",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "14565",
+      "nom_commune": "SAINT COME DE FRESNE",
+      "code_departement": "14",
+      "nom_departement": "Calvados",
+      "code_region": "28",
+      "nom_region": "Normandie",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2022_750",
+          "url_decret": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000045726134",
+          "start_date": "2022-05-01",
+          "end_date": "2023-07-31",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2023_698",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047911613",
+          "start_date": "2023-08-01",
+          "end_date": "2024-06-10",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2024_531",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049690164",
+          "start_date": "2024-06-11",
+          "end_date": "2026-02-13",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "14605",
+      "nom_commune": "SAINT LAURENT SUR MER",
+      "code_departement": "14",
+      "nom_departement": "Calvados",
+      "code_region": "28",
+      "nom_region": "Normandie",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2024_531",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049690164",
+          "start_date": "2024-06-11",
+          "end_date": "2026-02-13",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "14709",
+      "nom_commune": "TRACY SUR MER",
+      "code_departement": "14",
+      "nom_departement": "Calvados",
+      "code_region": "28",
+      "nom_region": "Normandie",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "14739",
+      "nom_commune": "VER SUR MER",
+      "code_departement": "14",
+      "nom_departement": "Calvados",
+      "code_region": "28",
+      "nom_region": "Normandie",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "14745",
+      "nom_commune": "VIERVILLE SUR MER",
+      "code_departement": "14",
+      "nom_departement": "Calvados",
+      "code_region": "28",
+      "nom_region": "Normandie",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2024_531",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049690164",
+          "start_date": "2024-06-11",
+          "end_date": "2026-02-13",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "17004",
+      "nom_commune": "ILE D AIX",
+      "code_departement": "17",
+      "nom_departement": "Charente-Maritime",
+      "code_region": "75",
+      "nom_region": "Nouvelle-Aquitaine",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2022_750",
+          "url_decret": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000045726134",
+          "start_date": "2022-05-01",
+          "end_date": "2023-07-31",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2023_698",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047911613",
+          "start_date": "2023-08-01",
+          "end_date": "2024-06-10",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2024_531",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049690164",
+          "start_date": "2024-06-11",
+          "end_date": "2026-02-13",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "17010",
+      "nom_commune": "ANGOULINS",
+      "code_departement": "17",
+      "nom_departement": "Charente-Maritime",
+      "code_region": "75",
+      "nom_region": "Nouvelle-Aquitaine",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2023_698",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047911613",
+          "start_date": "2023-08-01",
+          "end_date": "2024-06-10",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2024_531",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049690164",
+          "start_date": "2024-06-11",
+          "end_date": "2026-02-13",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "17015",
+      "nom_commune": "ARCES",
+      "code_departement": "17",
+      "nom_departement": "Charente-Maritime",
+      "code_region": "75",
+      "nom_region": "Nouvelle-Aquitaine",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2022_750",
+          "url_decret": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000045726134",
+          "start_date": "2022-05-01",
+          "end_date": "2023-07-31",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2023_698",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047911613",
+          "start_date": "2023-08-01",
+          "end_date": "2024-06-10",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2024_531",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049690164",
+          "start_date": "2024-06-11",
+          "end_date": "2026-02-13",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "17028",
+      "nom_commune": "AYTRE",
+      "code_departement": "17",
+      "nom_departement": "Charente-Maritime",
+      "code_region": "75",
+      "nom_region": "Nouvelle-Aquitaine",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2023_698",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047911613",
+          "start_date": "2023-08-01",
+          "end_date": "2024-06-10",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2024_531",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049690164",
+          "start_date": "2024-06-11",
+          "end_date": "2026-02-13",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "17093",
+      "nom_commune": "CHATEAU D OLERON",
+      "code_departement": "17",
+      "nom_departement": "Charente-Maritime",
+      "code_region": "75",
+      "nom_region": "Nouvelle-Aquitaine",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2023_698",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047911613",
+          "start_date": "2023-08-01",
+          "end_date": "2024-06-10",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2024_531",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049690164",
+          "start_date": "2024-06-11",
+          "end_date": "2026-02-13",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "17094",
+      "nom_commune": "CHATELAILLON PLAGE",
+      "code_departement": "17",
+      "nom_departement": "Charente-Maritime",
+      "code_region": "75",
+      "nom_region": "Nouvelle-Aquitaine",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2023_698",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047911613",
+          "start_date": "2023-08-01",
+          "end_date": "2024-06-10",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2024_531",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049690164",
+          "start_date": "2024-06-11",
+          "end_date": "2026-02-13",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "17153",
+      "nom_commune": "ESNANDES",
+      "code_departement": "17",
+      "nom_departement": "Charente-Maritime",
+      "code_region": "75",
+      "nom_region": "Nouvelle-Aquitaine",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2023_698",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047911613",
+          "start_date": "2023-08-01",
+          "end_date": "2024-06-10",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2024_531",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049690164",
+          "start_date": "2024-06-11",
+          "end_date": "2026-02-13",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "17168",
+      "nom_commune": "FOURAS",
+      "code_departement": "17",
+      "nom_departement": "Charente-Maritime",
+      "code_region": "75",
+      "nom_region": "Nouvelle-Aquitaine",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2022_750",
+          "url_decret": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000045726134",
+          "start_date": "2022-05-01",
+          "end_date": "2023-07-31",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2023_698",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047911613",
+          "start_date": "2023-08-01",
+          "end_date": "2024-06-10",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2024_531",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049690164",
+          "start_date": "2024-06-11",
+          "end_date": "2026-02-13",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "17190",
+      "nom_commune": "HOUMEAU",
+      "code_departement": "17",
+      "nom_departement": "Charente-Maritime",
+      "code_region": "75",
+      "nom_region": "Nouvelle-Aquitaine",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2022_750",
+          "url_decret": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000045726134",
+          "start_date": "2022-05-01",
+          "end_date": "2023-07-31",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2023_698",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047911613",
+          "start_date": "2023-08-01",
+          "end_date": "2024-06-10",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2024_531",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049690164",
+          "start_date": "2024-06-11",
+          "end_date": "2026-02-13",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "17225",
+      "nom_commune": "MATHES",
+      "code_departement": "17",
+      "nom_departement": "Charente-Maritime",
+      "code_region": "75",
+      "nom_region": "Nouvelle-Aquitaine",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2022_750",
+          "url_decret": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000045726134",
+          "start_date": "2022-05-01",
+          "end_date": "2023-07-31",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2023_698",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047911613",
+          "start_date": "2023-08-01",
+          "end_date": "2024-06-10",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2024_531",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049690164",
+          "start_date": "2024-06-11",
+          "end_date": "2026-02-13",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "17230",
+      "nom_commune": "MESCHERS SUR GIRONDE",
+      "code_departement": "17",
+      "nom_departement": "Charente-Maritime",
+      "code_region": "75",
+      "nom_region": "Nouvelle-Aquitaine",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2023_698",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047911613",
+          "start_date": "2023-08-01",
+          "end_date": "2024-06-10",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2024_531",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049690164",
+          "start_date": "2024-06-11",
+          "end_date": "2026-02-13",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "17237",
+      "nom_commune": "MOEZE",
+      "code_departement": "17",
+      "nom_departement": "Charente-Maritime",
+      "code_region": "75",
+      "nom_region": "Nouvelle-Aquitaine",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2024_531",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049690164",
+          "start_date": "2024-06-11",
+          "end_date": "2026-02-13",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "17264",
+      "nom_commune": "NIEUL SUR MER",
+      "code_departement": "17",
+      "nom_departement": "Charente-Maritime",
+      "code_region": "75",
+      "nom_region": "Nouvelle-Aquitaine",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2023_698",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047911613",
+          "start_date": "2023-08-01",
+          "end_date": "2024-06-10",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2024_531",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049690164",
+          "start_date": "2024-06-11",
+          "end_date": "2026-02-13",
+          "is_active": false
+        },
+        {
+          "numero_decret": "2026_95",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493953",
+          "start_date": "2026-02-14",
+          "end_date": "2099-12-31",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "code_commune": "17300",
+      "nom_commune": "ROCHELLE",
+      "code_departement": "17",
+      "nom_departement": "Charente-Maritime",
+      "code_region": "75",
+      "nom_region": "Nouvelle-Aquitaine",
+      "is_currently_active": true,
+      "trait_de_cote_historique": [
+        {
+          "numero_decret": "2023_698",
+          "url_decret": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047911613",
+          "start_date": "2023-08-01",
+          "end_date": "2024-06-10",
+          "is_active": false
+        }
+      ]
+    }
+  ]
+}
