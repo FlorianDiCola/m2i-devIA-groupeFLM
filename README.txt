@@ -1,0 +1,1 @@
+Bienvenue dane le repository du projet fil rouge de la formation Developpeur IA
