@@ -50,19 +50,7 @@ Le déroulé, séance par séance, figure dans le [TP 0](tp/tp_00_cadrage_projet
 **Séance 4 — Problèmes envisagés** (qui les rencontre, ce qu'un système d'IA pourrait appuyer)
 
 > _Pistes_
-
-**Séances 5 et 6 — Sources de données et sujet retenu** (les sources figurent aussi dans le tableau de la partie 2)
-
-> _Les sources, avec leurs liens, et le projet en deux phrases_
-
-**Séance 7 — Périmètre du projet**
-
-- Qui utilise le système, et comment.
-- Ce que le système prédit ou reconnaît.
-- Ce qui reste hors du périmètre.
-
-> _Réponses_
-Problèmes à solutionner :
+> Problèmes à solutionner :
   - Baignade autorisée selon qualité de l'eau
   - Risque cutanée pour les personnes sensibles
   - Impact environnemental de la pollution
@@ -75,6 +63,18 @@ Tâche de l'IA :
   - Analyser les taux de différents irritants/polluants et certaines algues selon les relevés publiques
   - Analyser la couleur des bords des images satellites
   - Utiliser les précédentes données pour prédire la futures interdiction selon ce qui avait déjà été décidé
+
+**Séances 5 et 6 — Sources de données et sujet retenu** (les sources figurent aussi dans le tableau de la partie 2)
+
+> _Les sources, avec leurs liens, et le projet en deux phrases_
+
+**Séance 7 — Périmètre du projet**
+
+- Qui utilise le système, et comment.
+- Ce que le système prédit ou reconnaît.
+- Ce qui reste hors du périmètre.
+
+> _Réponses_
 
 
 **Séance 8 — Retours de la présentation**
