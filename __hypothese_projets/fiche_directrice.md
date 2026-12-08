@@ -38,6 +38,7 @@ Le déroulé, séance par séance, figure dans le [TP 0](tp/tp_00_cadrage_projet
 **Séance 1 — Domaines d'intérêt**
 
 > _Réponse_
+> Ce domaine d’intérêt recoupe la santé publique, la sécurité des usagers et la protection de l’environnement
 
 **Séance 2 — Veille : usages réels de l'IA dans ces domaines** (fonction, utilisateurs, sources)
 
@@ -64,7 +65,7 @@ Qui le rencontre :
 
 Tâche de l'IA :  
   - Analyser les taux de différents irritants/polluants et certaines algues selon les relevés publiques
-  - Analyser la couleur des bords des images satellites
+  - Analyser la couleur des bords des images satellites  (pollution et/ou présence de baïnes)
   - Utiliser les précédentes données pour prédire la futures interdiction selon ce qui avait déjà été décidé  
 
 **Séances 5 et 6 — Sources de données et sujet retenu** (les sources figurent aussi dans le tableau de la partie 2)
