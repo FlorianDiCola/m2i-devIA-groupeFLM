@@ -49,16 +49,19 @@ Le déroulé, séance par séance, figure dans le [TP 0](tp/tp_00_cadrage_projet
 
 **Séance 4 — Problèmes envisagés** (qui les rencontre, ce qu'un système d'IA pourrait appuyer)
 
-> _Pistes_  
-Problèmes à solutionner :
+> _Pistes_
+
+Problèmes à solutionner :  
   - Baignade autorisée selon qualité de l'eau
   - Risque cutanée pour les personnes sensibles
-  - Impact environnemental de la pollution  
+  - Impact environnemental de la pollution
+
 Qui le rencontre :  
   - Touristes
   - Baigneurs 
   - Sports en mer
-  - Pouvoirs publiques (recherche, impact de politique environnementale)  
+  - Pouvoirs publiques (recherche, impact de politique environnementale)
+
 Tâche de l'IA :  
   - Analyser les taux de différents irritants/polluants et certaines algues selon les relevés publiques
   - Analyser la couleur des bords des images satellites
