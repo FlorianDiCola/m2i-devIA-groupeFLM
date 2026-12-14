@@ -74,9 +74,12 @@ Tâche de l'IA :
 
 **Séance 7 — Périmètre du projet**
 
-- Qui utilise le système, et comment.
-- Ce que le système prédit ou reconnaît.
-- Ce qui reste hors du périmètre.
+- Qui utilise le système, et comment
+  Touristes, surveillance de baignade, service public
+- Ce que le système prédit ou reconnaît
+  Niveau de toxicité (biologique ou polluant) associé à la couleur de l'eau
+- Ce qui reste hors du périmètre
+  Présence de prédateurs
 
 > _Réponses_
 
