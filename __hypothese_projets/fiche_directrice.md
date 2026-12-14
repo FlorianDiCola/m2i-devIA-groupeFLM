@@ -71,9 +71,9 @@ Tâche de l'IA :
 **Séances 5 et 6 — Sources de données et sujet retenu** (les sources figurent aussi dans le tableau de la partie 2)
 
 > _Les sources, avec leurs liens, et le projet en deux phrases_
-> Copernicus Data Space Ecosystem (compte créé avec token)
-> Quadrige (GraphQL)
-> Surval (CSV)
+Copernicus Data Space Ecosystem (compte créé avec token)
+Quadrige (GraphQL)
+Surval (CSV)
 
 **Séance 7 — Périmètre du projet**
 
