@@ -1,0 +1,79 @@
+import pandas as pd
+import os
+import time
+import psutil
+import zipfile
+
+
+fichier = input (f"Votre fichier à lire : ")
+
+print("=" * 55)
+print("          DIAGNOSTIC DU FICHIER CSV")
+print("=" * 55)
+
+# 1. Répertoire de travail
+print("\n1. REPERTOIRE DE TRAVAIL")
+print(os.getcwd())
+
+# 2. Vérifier que le fichier existe
+print("\n2. EXISTENCE DU FICHIER")
+existe = os.path.exists(fichier)
+print(f"Le fichier existe-t-il ? {existe}")
+
+if existe:
+
+    # 3. Taille du fichier
+    taille = os.path.getsize(fichier)
+    taille_go = taille / (1024 ** 3)
+
+    print("\n3. TAILLE DU FICHIER")
+    print(f"Taille : {taille_go:.2f} Go")
+
+    # 4. Lire l'en-tête
+    print("\n4. COLONNES DU FICHIER")
+
+    with open(fichier, "r", encoding="utf-8") as f:
+        entete = f.readline()
+
+    colonnes = next(iter(pd.read_csv(
+        fichier, nrows=0
+    ).columns))
+
+    df_entete = pd.read_csv(fichier, nrows=0)
+    print("Nombre de colonnes :", len(df_entete.columns))
+    print(list(df_entete.columns))
+
+    # 5. Compter les lignes
+    print("\n5. NOMBRE TOTAL DE LIGNES")
+
+    debut = time.time()
+
+    with open(fichier, "r", encoding="utf-8") as f:
+        nb_lignes = sum(1 for ligne in f) - 1
+
+    print(f"Nombre de lignes : {nb_lignes:,}".replace(",", " "))
+    print(f"Temps de comptage : {time.time() - debut:.2f} secondes")
+
+    # 6. Tester le chargement de 1000 lignes
+    print("\n6. TEST DE CHARGEMENT")
+
+    nb_rows = 1000
+    debut = time.time()
+
+    test = pd.read_csv(fichier, nrows=nb_rows)
+
+    print("Dimensions :", test.shape)
+    print(f"Temps de chargement : {time.time() - debut:.2f} secondes")
+
+    # 7. Mémoire RAM
+    print("\n7. MEMOIRE RAM")
+
+    memoire = psutil.virtual_memory()
+
+    print(f"Mémoire totale : {memoire.total / (1024**3):.2f} Go")
+    print(f"Mémoire disponible : {memoire.available / (1024**3):.2f} Go")
+    print(f"Mémoire utilisée : {memoire.percent:.1f} %")
+
+print("\n" + "=" * 55)
+print("             FIN DU DIAGNOSTIC")
+print("=" * 55)
